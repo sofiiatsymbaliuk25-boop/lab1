@@ -1,0 +1,27 @@
+# secrets: never in the build context
+.env
+.env.*
+
+# git and editor junk
+.git
+.gitignore
+.idea/
+.vscode/
+*.swp
+
+# python build junk
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# things the image does not need
+Dockerfile*
+.dockerignore
+compose*.yaml
+docker-compose*.yml
+init-db/
+partner/
+*.md
